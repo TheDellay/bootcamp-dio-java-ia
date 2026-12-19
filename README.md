@@ -1,4 +1,4 @@
-\# Bootcamp DIO: Java
+# Bootcamp DIO: Java
 
 
 
@@ -10,9 +10,9 @@ Este repositório reúne os exercícios que resolvo no bootcamp de Java da DIO. 
 
 
 
-\## Exercícios
+## Exercícios
 
 
 
-\- \[01 - Conta Bancária](01-conta-bancaria/): classes, atributos privados, construtor e encapsulamento, com cheque especial e taxa de 20%.
+- [01 - Conta Bancária](01-conta-bancaria/): classes, atributos privados, construtor e encapsulamento, com cheque especial e taxa de 20%.
 
