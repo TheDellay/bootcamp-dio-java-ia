@@ -15,4 +15,4 @@ Este repositório reúne os exercícios que resolvo no bootcamp de Java da DIO. 
 
 
 - [01 - Conta Bancária](01-conta-bancaria/): classes, atributos privados, construtor e encapsulamento, com cheque especial e taxa de 20%.
-
+- [02 - Funções do Carro](02-funcoes-carro/): estado de um objeto (ligado, marcha e velocidade), condições combinadas com `&&` e `||` e regras que dependem umas das outras, como as faixas de velocidade por marcha.
